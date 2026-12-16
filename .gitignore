@@ -1,0 +1,9 @@
+work/
+*.apk
+*.img
+*.bin
+*.pk8
+*.pem
+*.jks
+*.keystore
+__pycache__/

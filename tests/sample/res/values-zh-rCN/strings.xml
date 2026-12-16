@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_settings">设置</string>
+    <string name="title_language">语言</string>
+    <string name="battery_level">剩余电量 %1$d%%</string>
+    <string name="open_trunk">打开后备箱</string>
+    <string name="brand" translatable="false">车机</string>
+    <string name="version">V1.0</string>
+</resources>
